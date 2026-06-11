@@ -1,0 +1,93 @@
+.form{
+    padding: 1rem;
+}
+
+.formGroup{
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.formGroup label{
+    margin-bottom: 1.5rem;
+    display: block;
+    font-weight: bold;
+}
+
+.formGroup input, .formGroup textarea{
+    font: inherit;
+    display: block;
+    width: 100%;
+    color: #000;
+    padding: 0.25rem;
+    border: 2px solid #2c292d;
+    border-radius: 4px;
+    border: none;
+}
+
+.actions{
+    text-align: right;
+    margin-top: 1rem;
+    font-size: 1.6rem;
+}
+.actions button{
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+    color: #155a07ef;
+    border: none;
+    padding: 1rem 5rem;
+    border-radius: 10rem;
+    background-color: #eee;
+}
+.actions .button-span{
+    display: inline-block;
+    background-image: linear-gradient(to right bottom, #155a07ef, 
+    #06f51ac9);
+    border-radius: 10rem;
+    padding: .3rem;
+}
+
+.actions button:hover, .actions button:active{
+    color: #fff;
+    background-image: linear-gradient(to right bottom, #155a07ef, 
+    #06f51ac9);}
+.signin-header{
+    background-image: linear-gradient(to right bottom, #52c542c5,
+    rgba(37, 134, 7, 0.788));
+    height: 7rem;
+    font-size: 2rem;
+    width: 100%;
+}
+
+.signin-header img{
+    margin:1rem !important;
+}
+.signin-main{
+    padding: 20rem 0;
+    background-color: #eee;
+}
+
+.signin{
+    padding: 15rem 10rem;
+
+    background-size: cover;
+    background-position: center;
+    background-image: linear-gradient(to right bottom, #3eaa34c5,
+    rgba(37, 134, 7, 0.788)), url(https://media.istockphoto.com/photos/shot-of-a-cute-vintage-teapot-in-a-campsite-near-to-lake-picture-id1305448692?b=1&k=20&m=1305448692&s=170667a&w=0&h=JIAAnIWgx2dwTi96Zn37rauFCRV11EBIPeTbwAjbpPc=)
+}
+
+.signin ul{
+    list-style: none;
+    text-align: left;
+    color: #fff;
+    text-transform: capitalize;
+
+}
+.signin ul li{
+    font-size: 2rem;
+
+
+}
+.u-margin-big{
+    margin-bottom: 5rem;
+}

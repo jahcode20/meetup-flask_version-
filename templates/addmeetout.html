@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+
+{% block title %} sign in|| an amazing place for amazing people {% endblock %}
+
+
+{% block body %} 
+
+<header class="signin-header">
+    <div class="row ">
+        <div class="col-1-of-4">
+            <div class="logo-box">
+                <img src="../static//img/logo-white.png" alt="logo" class="logo">
+            </div> 
+        </div>
+        <div class="col-3-of-4">
+            <ul class="nav-list">
+                <li class="nav-item"> <a href="/" class="nav-link">All Meetout</a></li>
+                <li class="nav-item"> <a href="/addmeetout" class="nav-link">Add Meetout</a></li>
+                <li class="nav-item"> <a href="/auth" class="nav-link">sign in</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+<main class="signin-main">
+    <div class="row">
+        <div class="col-1-of-2">
+            <form action="{{url_for('Postmeetout')}}" method="POST" class="form">
+                <div class="formGroup">
+                    <label htmlFor="title">Meetup Title</label>
+                    <input id="title" type="text" name="title" />
+                </div>
+                <div class="formGroup">
+                    <label htmlFor="address">Meetup address</label>
+                    <input id="address" type="text" name="address" />
+                </div>
+                <div class="formGroup">
+                    <label htmlFor="image">Meetup url</label>
+                    <input id="image" type="url" name="url" />
+                </div>
+                <div class="formGroup">
+                    <label htmlFor="description">Meetup description</label>
+                    <textarea id="description" name="description" rows={8} cols={9}></textarea>
+                </div>
+                <div class="actions">
+                    <span class="button-span">
+                        <button> add Meetup</button>
+                    </span>
+                </div>
+            </form>
+        </div>
+        <div class="col-1-of-2">
+            col-1-of-2
+        </div>
+    </div>
+</main>
+{% endblock %}

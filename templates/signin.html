@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+
+{% block title %} sign in|| an amazing place for amazing people {% endblock %}
+
+
+{% block body %} 
+
+<header class="signin-header">
+    <div class="row ">
+        <div class="col-1-of-4">
+            <div class="logo-box">
+                <img src="../static//img/logo-white.png" alt="logo" class="logo">
+            </div> 
+        </div>
+        <div class="col-3-of-4">
+            <ul class="nav-list">
+                <li class="nav-item"> <a href="/" class="nav-link">All Meetout</a></li>
+                <li class="nav-item"> <a href="/addmeetout" class="nav-link">Add Meetout</a></li>
+                <li class="nav-item"> <a href="/auth" class="nav-link">sign in</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+<main class="signin-main">
+    <div class="row">
+        <div class="col-1-of-2">
+            <div class="u-center-item u-margin-big">
+                <h2 class="heading-secondary "> sign in</h2>
+            </div>
+            <form action="{{url_for('Signin')}}" method="POST" class="form">
+                <div class="formGroup">
+                    <label for="title">email </label>
+                    <input id="title" type="email" name="email" />
+                </div>
+                <div class="formGroup">
+                    <label for="address">password </label>
+                    <input id="address" type="password" name="password" />
+               
+                </div>
+                <div class="actions">
+                   <span class="button-span">
+                    <button> sign in</button>
+                   </span>
+                </div>
+            </form>
+        </div>
+        <div class="col-1-of-2 signin">
+            <ul>
+                <li> &RightTriangleBar; join the world best</li>
+                <li>&RightTriangleBar; home for the homeless</li>
+                <li>&RightTriangleBar; welcome</li>
+            </ul>
+        </div>
+    </div>
+</main>
+
+{% endblock %}

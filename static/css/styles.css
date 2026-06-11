@@ -1,0 +1,503 @@
+
+*::after, *::before, *{
+    box-sizing: inherit;
+    padding: 0;
+    margin: 0
+}
+
+html{
+    font-size: 62.5%;
+
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    padding: 0 2rem;
+    box-sizing: border-box;
+    line-height: 1.7;
+    color: #777;
+}
+.header{
+    background-image: linear-gradient(to right bottom, rgba(62, 170, 52, 0.774),
+     rgba(37, 134, 7, 0.788)), url(https://media.istockphoto.com/photos/man-is-playing-with-his-terrier-dog-while-on-camping-picture-id1297255093?b=1&k=20&m=1297255093&s=170667a&w=0&h=lB8lCz1j7DEuL4uSoXpGEOFVvSwDM4HLBjfqnhHWbJE=);
+     height: 95vh;
+     background-position: top;
+     background-size: cover;
+     clip-path: polygon(0 0,  100% 0, 100% 75vh, 0 100%)  ;
+     position: relative;
+}
+
+.header .logo-box{
+   /* position: absolute;
+    top: 3.5rem;
+    left: 3.5rem;
+    */
+    position: relative;
+    top: 1rem;
+    left: 0;
+}
+
+.logo-box .logo{
+    height: 4rem;
+
+}
+.nav-list{
+    list-style: none;
+    font-size: 2.5rem;
+    height: 4rem;
+    margin-left: 20%;
+    display: inline-block;
+}
+.nav-item{
+    
+    display: inline-block;
+    margin-left: 6rem;
+    padding: .5rem 0;
+}
+.nav-link:link, .nav-link:visited, .nav-link{
+    text-decoration: none;
+    color:#fff;
+    font-size: inherit;
+}
+.nav-link:hover{
+    border-bottom: 5px solid #fff;
+    color: #eee;
+}
+.header .text-box{
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.header .heading-primary{
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.heading-primary .heading-primary-main{
+    font-size: 6rem;
+    font-weight: 700;
+    letter-spacing: 3.5rem;
+    display: block;
+    animation: moveInLeft 1s ease-in-out;
+    backface-visibility: hidden;
+}
+
+.heading-primary .heading-primary-sub{
+    font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: 1.4rem;
+    display: block;
+    animation: MoveInRight 1s ease-in-out
+}
+
+.u-margin-small{
+    margin-bottom: 2.5rem;
+}
+
+.btn:link, .btn:visited, .btn{
+    text-decoration: none;
+    padding: 1.5rem 2rem;
+    font-size: 2rem;
+    display: inline-block;
+    border-radius: 10rem;
+    transition: all .3s;
+    position: relative;
+    border: none;
+
+}
+
+.btn-white{
+    color: #777;
+    background-color: #fff;
+}
+
+.btn:hover{
+    transform: translateY(-4px);
+}
+.btn:active{
+    transform: translateY(-2px);
+}
+
+.btn::after{
+    content: "";
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    z-index: -1;
+    border-radius: 10rem;
+    transition: 1s;
+}
+
+.btn:hover::after{
+    opacity: 0;
+    transform: scale(1.4, 1.3);
+}
+.btn-white::after{
+    background-color: #fff;
+
+}
+
+.btn-animated{
+    animation: moveInUp 1s;
+}
+@keyframes moveInLeft {
+    0%{
+        opacity: 0;
+        transform: translateX(-20rem);
+    }
+    80%{
+        transform: translateX(1.5rem);
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes MoveInRight {
+    0%{
+        opacity: 0;
+        transform: translateX(20rem);
+    }
+    80%{
+        transform: translateX(-1.5rem);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes moveInUp {
+    0%{
+        opacity: 0;
+        transform: translateY(10rem);
+    }
+    80%{
+        transform: translateY(-2px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+.section-about{
+    background-color: #eee;
+    padding: 20rem 0;
+    margin-top: -14rem;
+}
+
+.u-center-item{
+    text-align: center;
+}
+.heading-secondary{
+    font-size: 3.5rem;
+    background-image: linear-gradient( to right bottom, rgba(62, 170, 52, 0.774),
+    rgba(37, 134, 7, 0.788));
+    color: transparent;
+    -webkit-background-clip: text;
+    display: inline-block;
+    text-transform: uppercase;
+
+
+}
+.heading-secondary:hover{
+    transform: skewY(-4deg) scale(1.2);
+    text-shadow: 0 1rem 2rem rgba(0, 0, 0, .7);
+}
+.row{
+    margin: 0 auto;
+    max-width: 114rem;
+}
+
+.row::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+.row:not(:last-child){
+    margin-bottom: 2rem;
+}
+[class^=col-]{
+    float: left;
+}
+
+[class^=col-]:not(:last-child){
+    margin-right: 6rem;
+}
+
+.col-1-of-2{
+    width: calc((100% - 6rem) / 2);
+}
+
+.col-1-of-4{
+    width: calc((100% - (6rem * 3)) / 4);
+
+}
+
+.col-3-of-4{
+    width: calc(3 * ((100% - (6rem * 3)) / 4) + 6rem * 2);
+}
+
+.col-1-of-3{
+    width: calc((100% - (6rem * 2)) /3 );
+}
+.heading-tertiary{
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    
+}
+
+.paragraph{
+    font-size: 1.2rem;
+    text-transform: capitalize;
+}
+
+.paragraph:not(:last-child){
+    margin-bottom: 3rem;
+}
+
+.u-margin-tiny{
+    margin-bottom: 1rem;
+}
+
+.btn-small:link, .btn-small:visited, 
+.btn-small{
+    border-bottom: 2px solid rgba(62, 170, 52, 0.774);
+    background-color: transparent;
+    color: rgba(62, 170, 52, 0.774);
+    padding: 1.5rem 2rem;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: all 1s;
+    display: inline-block;
+}
+
+.btn-small:hover{
+    transform: translateY(-10px);
+    background-color: rgba(62, 170, 52, 0.774);
+    color: #fff;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .5);
+}
+.btn-small:active{
+    transform: translateY(-2px);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .5);
+
+}
+.composition{
+    position: relative;
+}
+
+.composition-photo{
+    position: absolute;
+    width: 55%;
+    box-shadow:  0 1rem 2rem rgba(0, 0, 0, .5);
+    transition: .3s;
+    outline-offset: .5rem;
+}
+
+.composition-photo-1{
+    position: absolute;
+    top: -2rem;
+    left: 0;
+}
+
+.composition-photo-2{
+    top: 2rem;
+    right: 0;
+}
+
+.composition-photo-3{
+    top: 10rem;
+    left: 20%;
+}
+.composition-photo:hover{
+    transform: scale(1.13);
+    box-shadow:  0 .5rem 1rem rgba(0, 0, 0, .5);
+    outline: 3px solid rgba(62, 170, 52, 0.774);
+    z-index: 20;
+
+}
+.composition:hover .composition-photo:not(:hover){
+    transform: scale(0.9);
+
+}
+
+.section-features{
+    margin-top: -11rem;
+    padding: 15rem 0;
+    background-image: linear-gradient(to right bottom, rgba(62, 170, 52, 0.774),
+    rgba(37, 134, 7, 0.788)), url(/static//img/nat-4.jpg);
+    transform: skewY(-7deg);
+}
+
+.section-features > *{
+    transform: skewY(7deg);
+}
+
+.feature-box{
+    background-color: #f4f4f4;
+    padding: 2rem;
+    opacity: .7;
+}
+.feature-icon{
+    font-size: 6rem;
+    background-image: linear-gradient(to right bottom, rgba(62, 170, 52, 0.774),
+    rgba(37, 134, 7, 0.788));
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+}
+
+.feature-text{
+    font-size: 1.2rem;
+    padding-bottom: 2rem;
+}
+
+.feature-box:hover{
+    transform: scale(1.15);
+}
+
+.section-tours{
+    padding: 20rem 0;
+    background-color: #eee;
+    margin-top: -13rem;
+}
+
+.card{
+    height: 50rem;
+    position: relative;
+    perspective: 150rem;
+}
+
+.card-side{
+    height: 50rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    backface-visibility: hidden;
+    transition: all 3s;
+
+}
+
+.card-side-front{
+    background-color: white;
+    z-index: 2;
+
+}
+
+.card-side-back{
+    background-color: chartreuse;
+    transform: rotateY(-180deg);
+
+}
+
+.card:hover .card-side-front{
+    transform: rotateY(180deg);
+
+}
+
+.card:hover .card-side-back{
+    transform: rotateY(0);
+}
+
+/*card-side-front-picture{
+    background-size: cover;
+    height: 23rem;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    display: block;
+ width: 100%;
+ opacity: .2;
+ 
+}
+
+.test{
+    display: inline-block;
+    background-image: linear-gradient(to right bottom,
+    rgba( 255, 185, 0, 1) ,rgba(255, 119, 48, 1));
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    width: 100%;
+
+}
+
+.cardheader{
+    position: relative;
+    top: -10rem;
+}
+*/
+.card-side-front-picture{
+    -webkit-clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    height: 23rem;
+    background-size: cover;
+
+
+}
+
+ .picture-1{
+    background-image: linear-gradient(to right bottom,
+    rgba( 255, 185, 0, .8) ,rgba(255, 119, 48, .6)),
+    url(/static/img/nat-5.jpg);
+
+
+}
+.picture-2{
+    background-image: linear-gradient(to right bottom,
+    rgba( 41, 152, 255, .8) ,rgba(86, 67, 250 , 0.8));
+    }
+
+.picture-3{
+    background-image: linear-gradient(to right bottom,
+    rgba(13, 134, 13, 0.8),
+ rgba(35, 222, 35, 0.8))
+}
+.card-heading{
+    font-size: 2.6rem;
+    text-transform: uppercase;
+    text-align: right;
+    position: absolute;
+    top: 12rem;
+    right: 2rem;
+    font-weight: 300;
+    color: #fff;
+    width: 75%;
+
+}
+
+.span-card-heading{
+    -webkit-box-decoration-break: clone;
+    padding:  1rem 1.5rem;
+}
+
+.span-card-heading-1{
+    background-image: linear-gradient(to right bottom,
+    rgba( 255, 185, 0, .8) ,rgba(255, 119, 48, .6));
+    
+}
+
+.card-details{
+    padding: 2rem;
+}
+
+.card-details ul{
+    list-style: none;
+    width: 80%;
+  margin: 0 auto;
+}
+
+.card-details ul li{
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 1rem;
+
+}
+.card-details ul li:not(:last-child){
+ border-bottom: 1px solid #777;
+}
